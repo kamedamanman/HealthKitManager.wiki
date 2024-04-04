@@ -1,0 +1,2 @@
+HealthKit のデータを読み込むため、Info.Plistにこのキーの追加が必要
+https://developer.apple.com/documentation/bundleresources/information_property_list/nshealthshareusagedescription
